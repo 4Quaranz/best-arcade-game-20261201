@@ -1,0 +1,36 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #04050d;
+  overflow: hidden;
+}
+
+#stage {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+#game {
+  max-width: 96vw;
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  border: 1px solid #1c2b52;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(53, 224, 255, 0.16), 0 0 90px rgba(157, 107, 255, 0.10);
+  background: #05060f;
+  cursor: crosshair;
+}
+
+#hint {
+  color: #5f739e;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  user-select: none;
+}
